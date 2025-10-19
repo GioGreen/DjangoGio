@@ -1,0 +1,15 @@
+# .flake8
+[flake8]
+# Excluir directorios generados o de terceros
+exclude = .git, __pycache__, .vscode, .conda, env, .venv
+
+# Ignorar advertencias comunes que no son críticas:
+# E501: Ignorar límite de longitud de línea (black lo maneja)
+# W503: Ignorar línea rota antes de operador binario
+ignore = E501, W503
+
+# Longitud máxima de línea (para cuando no uses black)
+max-line-length = 88 
+
+# Número máximo de errores por archivo antes de parar
+max-complexity = 10
