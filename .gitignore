@@ -1,0 +1,14 @@
+# Ignorar Entornos y Cachés
+.venv/
+envs/
+.conda/
+__pycache__/
+*.pyc
+
+# Ignorar Artefactos de Django/BD
+db.sqlite3          # Base de datos de desarrollo
+/media/             # Archivos subidos por usuarios
+/static_root/       # Archivos estáticos recolectados
+
+.env
+.log

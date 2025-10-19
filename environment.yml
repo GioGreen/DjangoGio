@@ -1,0 +1,17 @@
+name: djangoproject-lts-dev
+channels:
+ - conda-forge
+ - defaults
+dependencies:
+ - python=3.12
+ - pip
+ - django=5.2           #framework
+ - gunicorn             #servidor 
+ - psycopg2-binary      #gestor postgressql
+ - pip:
+   - python-dotenv              #seguridad maxima .gitignore claves en .env
+   - djangorestframework        #para SPA o modo API
+   - pytest                     #pruebas unitarias
+   - pytest-django              #plugin de pytest para entender django
+   - black                      #Formateador
+   - flake8                     #Analisis estatico (bugs potenciales y codigo muerto)
