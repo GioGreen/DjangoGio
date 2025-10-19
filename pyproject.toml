@@ -2,15 +2,23 @@
 
 [tool.black]
 line-length = 88 
-
-# Este es un comentario TOML. Se usa para la documentación.
-# Excluye manage.py y el módulo de configuración global de la verificación de black.
-
-# extend-exclude usa una sintaxis especial para expresiones regulares multilinea en TOML.
-# La clave es CRUCIAL.
 extend-exclude = '''
 (
   /manage.py
   |/config/
 )
 '''
+
+[tool.pytest.ini_options]
+# Pytest usará esta opción para saber qué settings.py de Django cargar
+DJANGO_SETTINGS_MODULE = "config.settings"
+
+# Define dónde Pytest debe buscar tus archivos de prueba
+testpaths = "core"
+
+# Define los patrones de nombres de archivos que contienen pruebas (usa formato de lista TOML)
+python_files = [
+    "tests.py",
+    "test_*.py",
+    "*_tests.py"
+]
